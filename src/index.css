@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', 'Padauk', serif;
+    background-color: #fffdf9;
+    color: #2e261f;
+    overflow-x: hidden;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', 'Padauk', serif;
+}
+
+.font-vibes {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-padauk {
+  font-family: 'Padauk', sans-serif;
+}
+
+.font-noto-serif {
+  font-family: 'Noto Serif Display', 'Padauk', serif;
+}
+
+.font-z003 {
+  font-family: 'Noto Serif Display', 'Z003', 'URW Chancery L', 'Apple Chancery', 'Great Vibes', cursive;
+  font-style: italic;
+}
+
+/* Smooth fade in & fade out for Page 1 & Page 2 */
+@keyframes pageSmoothFade {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  82% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.99);
+  }
+}
+
+.animate-page-smooth {
+  animation: pageSmoothFade 4.2s ease-in-out forwards;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-page-in {
+  animation: pageFadeIn 0.85s ease forwards;
+}
+
+@keyframes pulseHint {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(3px);
+  }
+}
+
+.animate-pulse-hint {
+  animation: pulseHint 2s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.16);
+  }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.8s infinite ease-in-out;
+}
+
+@keyframes scrollHintFloat {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(5px);
+    opacity: 1;
+  }
+}
+
+.animate-scroll-hint {
+  animation: scrollHintFloat 2.2s ease-in-out infinite;
+}
+
+@keyframes vinylSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-vinyl-spin {
+  animation: vinylSpin 4.5s linear infinite;
+}
